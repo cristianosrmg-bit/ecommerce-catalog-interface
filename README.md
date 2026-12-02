@@ -1,8 +1,8 @@
 # Projeto Integrado 3
 
 ## Perfil e Preferências de Estágio
-1. Web Design
-2. Programação Front-End
+1. Programação Front-End
+2. Web Design
 3. Gestão de Conteúdos
 
 ## Proposta de Tecnologias a Estudar
