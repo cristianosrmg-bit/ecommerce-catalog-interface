@@ -95,3 +95,8 @@ Acompanhamento e comprovativos de evolução nos cursos selecionados:
 ### 17. Learn CSS:Box Model and Layout (Codecademy) — Learn CSS:Box Model and Layout 100% Concluído
 <img width="1245" height="691" alt="image" src="https://github.com/user-attachments/assets/2ed0a657-eb94-4b2e-8f7f-74e7a4bf24a0" />
 
+### 18. Learn React: Introduction (Codecademy) — Intro to JSX / React: The Virtual DOM 100% Concluído
+<img width="404" height="704" alt="image" src="https://github.com/user-attachments/assets/f0bfe32b-246d-45a4-8942-98d94fe68af2" />
+<img width="323" height="934" alt="image" src="https://github.com/user-attachments/assets/270e8c02-7ea0-4bed-8b47-93056cf97ced" />
+
+
