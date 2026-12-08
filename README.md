@@ -117,3 +117,5 @@ Acompanhamento e comprovativos de evolução nos cursos selecionados:
 ### 24. Learn React: Introduction (Codecademy) — Components Render Other Componentes 100% Concluído
 <img width="484" height="1405" alt="image" src="https://github.com/user-attachments/assets/54f7870c-85fb-4004-ad3d-5c0bf2dfbdc3" />
 
+### 25. Learn React: Introduction (Codecademy) — Props 100% Concluído
+<img width="487" height="1403" alt="image" src="https://github.com/user-attachments/assets/88bd0d0d-0264-47a6-ab69-d04576ba4257" />
