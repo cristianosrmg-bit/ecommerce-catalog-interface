@@ -123,3 +123,34 @@ Acompanhamento e comprovativos de evolução nos cursos selecionados:
 ### 26. Learn React: Introduction 100% Concluído (apenas a parte de graça)
 <img width="2559" height="1403" alt="image" src="https://github.com/user-attachments/assets/da98481c-b240-4b69-b10d-d16b38a67650" />
 
+---
+
+## Desenvolvimento do Projeto: Interface de Catálogo E-Commerce
+
+### 27. Configuração do Ambiente (Vite + React) e Instalação do Bootstrap
+Criação do projeto base com Vite, instalação das dependências `bootstrap` e `bootstrap-icons`, e organização da arquitetura de pastas (`src/components` e `src/data`) no Visual Studio Code.
+
+<img width="524" height="1486" alt="image" src="https://github.com/user-attachments/assets/cb26ea75-9649-42d9-85ea-700226ae0df6" />
+
+### 28. Configuração Global (`main.jsx`) e Base de Dados Simulada (`products.js`)
+Importação do CSS/JS do Bootstrap no ponto de entrada da aplicação e criação do array de objetos JavaScript com os produtos, categorias, preços e imagens do catálogo.
+
+<img width="2115" height="1479" alt="image" src="https://github.com/user-attachments/assets/f925ed8f-fbf3-4c23-ab7d-c780cfede062" />
+
+### 29. Protótipo Inicial: Grelha de Produtos e Gaveta do Carrinho (Offcanvas)
+Implementação dos primeiros componentes reutilizáveis (`Header`, `ProductList`, `ProductCard` e `CartSidebar`), permitindo adicionar artigos, alterar quantidades e calcular o total dinamicamente.
+
+<img width="1024" height="565" alt="image" src="https://github.com/user-attachments/assets/d05a4aca-ed0e-4063-9a7e-0d3af2daa8b9" />
+
+### 30. Refatoração UI/UX: Design Minimalista (Branco & Azul) e Lógica Avançada
+Redesign da interface com estética editorial minimalista (tipografia em maiúsculas, linhas finas e paleta Branco Puro + Azul Cobalto), integrando CSS Grid, Flexbox, filtros combinados (categoria + pesquisa + ordenação por preço) e persistência do carrinho com `localStorage`.
+
+<img width="2559" height="1405" alt="image" src="https://github.com/user-attachments/assets/3fd0fe80-e8ce-4ed7-b20f-682c055fbd51" />
+
+### 31. Testes de Responsividade (Desktop e Mobile)
+Validação da adaptação da grelha Bootstrap (`col-6 col-md-4 col-lg-3`) e da navegação em dispositivos móveis através das ferramentas de programador do navegador.
+
+<img width="1730" height="1406" alt="image" src="https://github.com/user-attachments/assets/09f6e55d-e3a6-4d5c-b847-07787a86198e" />
+<img width="1724" height="1343" alt="image" src="https://github.com/user-attachments/assets/bf1540d3-6e75-40fe-a5a0-bb4ba40f28ed" />
+
+
