@@ -105,3 +105,13 @@ Acompanhamento e comprovativos de evolução nos cursos selecionados:
 ### 20. Learn React: Introduction (Codecademy) — Your First React Component 100% Concluído
 <img width="477" height="1398" alt="image" src="https://github.com/user-attachments/assets/5fc3c009-d96e-4d1a-8776-958739198c12" />
 
+### 21. Learn React: Introduction (Codecademy) — Components and Advanced JSX 100% Concluído
+<img width="488" height="1405" alt="image" src="https://github.com/user-attachments/assets/afe2f2f7-2589-44a9-8fa1-615ec5c22f67" />
+
+### 22. Learn React: Introduction (Codecademy) — Components and Advanced JSX 100% Concluído
+<img width="2559" height="1401" alt="image" src="https://github.com/user-attachments/assets/f3045ab5-ae94-44f5-87b3-15f7e7e03541" />
+
+### 23. Learn React: Introduction (Codecademy) — React Components 100% Concluído (apenas a parte de graça)
+<img width="488" height="1401" alt="image" src="https://github.com/user-attachments/assets/482e5afe-8c4d-4bce-919f-cfa99b8407d7" />
+
+
