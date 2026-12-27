@@ -164,4 +164,10 @@ Implementação de uma lista simples de favoritos guardada no navegador com `use
 <img width="1577" height="990" alt="image" src="https://github.com/user-attachments/assets/6d029a1d-ca05-4e56-ad57-8717aeab97e1" />
 <img width="1592" height="1038" alt="image" src="https://github.com/user-attachments/assets/ca257119-2b6d-41d2-9ed6-efae9d844304" />
 
+### 34. Finalização de Compra Simples e Cupão de Desconto (`CartSidebar.jsx`)
+Adaptação do botão `FINALIZAR COMPRA` na gaveta lateral do carrinho para abrir um formulário simples com estado local (`useState`), incluindo nome completo, e-mail, morada, método de pagamento e campo opcional de desconto (`VOLT10` para 10% de abatimento). Após a submissão válida, o carrinho é limpo e é apresentada uma mensagem simples de confirmação.
+
+<img width="1590" height="1037" alt="image" src="https://github.com/user-attachments/assets/22902068-4baf-4fde-8801-70896c442bc1" />
+<img width="1588" height="1046" alt="image" src="https://github.com/user-attachments/assets/45e828d7-f8c9-4251-860d-f84fd634f51a" />
+
 
