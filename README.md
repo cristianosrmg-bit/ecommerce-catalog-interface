@@ -153,4 +153,9 @@ Validação da adaptação da grelha Bootstrap (`col-6 col-md-4 col-lg-3`) e da 
 <img width="1730" height="1406" alt="image" src="https://github.com/user-attachments/assets/09f6e55d-e3a6-4d5c-b847-07787a86198e" />
 <img width="1724" height="1343" alt="image" src="https://github.com/user-attachments/assets/bf1540d3-6e75-40fe-a5a0-bb4ba40f28ed" />
 
+### 32. Janela de Detalhe do Produto (`ProductModal.jsx`)
+Criação de um modal simples para visualizar os detalhes completos de cada artigo (imagem, categoria, nome, descrição e preço) ao clicar na imagem ou no título de um cartão. A funcionalidade usa `useState` em `App.jsx` para gerir o produto selecionado, passagem de dados via `props` e posicionamento fixo (`position: fixed`) em CSS, permitindo fechar no botão `X` ou adicionar o produto diretamente ao carrinho.
+
+<img width="1584" height="1054" alt="image" src="https://github.com/user-attachments/assets/52058ebf-58b9-468a-9626-59ff17706a09" />
+
 
