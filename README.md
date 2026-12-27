@@ -158,4 +158,10 @@ Criação de um modal simples para visualizar os detalhes completos de cada arti
 
 <img width="1584" height="1054" alt="image" src="https://github.com/user-attachments/assets/52058ebf-58b9-468a-9626-59ff17706a09" />
 
+### 33. Lista de Favoritos (`localStorage`) e Estado Vazio na Pesquisa
+Implementação de uma lista simples de favoritos guardada no navegador com `useState` e `useEffect` (`localStorage`), permitindo marcar ou desmarcar artigos através do ícone de coração no cartão do produto (`position: absolute` dentro de um contentor `position: relative`) e filtrar a vista pelo botão `FAVORITOS` no cabeçalho. Foi também adicionada uma mensagem simples com botão para limpar filtros quando a pesquisa ou o filtro não devolve resultados.
+
+<img width="1577" height="990" alt="image" src="https://github.com/user-attachments/assets/6d029a1d-ca05-4e56-ad57-8717aeab97e1" />
+<img width="1592" height="1038" alt="image" src="https://github.com/user-attachments/assets/ca257119-2b6d-41d2-9ed6-efae9d844304" />
+
 
